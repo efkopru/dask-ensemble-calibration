@@ -1,5 +1,7 @@
 # Dask-Accelerated S2S Ensemble Calibration
 
+By [Esad Kopru](https://www.ekopru.com/). Reuse only with credit: see [Credit and reuse](#credit-and-reuse).
+
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Active-green.svg)](https://efkopru.github.io/dask-ensemble-calibration/)
 
 This repository demonstrates the use of **Dask** for high-performance, parallel calibration of subseasonal-to-seasonal (S2S) ensemble forecasts. It shows how out-of-core multidimensional array operations can be leveraged to correct systematic biases and calibrate forecast uncertainty across large geographical domains and multi-member ensembles.
@@ -52,3 +54,11 @@ Or view and run the notebook:
 ```bash
 jupyter notebook notebooks/dask_ensemble_calibration.ipynb
 ```
+
+## Credit and reuse
+
+© 2026 Esad Kopru. Reuse only with credit. You may quote, copy, share, or adapt any part of this work, including its code, text, figures, and the notebook with its web page, only with this reference:
+
+> Esad Kopru, *Dask-Accelerated S2S Ensemble Calibration*, 2026, https://github.com/efkopru/dask-ensemble-calibration
+
+[LICENSE.md](LICENSE.md) has the full rules, and lists the material from others that needs its own credit.

@@ -1,5 +1,8 @@
+# Copyright 2026 Esad Kopru, https://github.com/efkopru/dask-ensemble-calibration. Reuse only with credit: see LICENSE.md.
 # %% [markdown]
 # # Project: Dask-Accelerated S2S Ensemble Calibration
+# 
+# By Esad Kopru, 2026. Reuse only with credit: Esad Kopru, Dask-Accelerated S2S Ensemble Calibration, 2026, https://github.com/efkopru/dask-ensemble-calibration
 # 
 # This project demonstrates a key competency for the "AI in S2S Research Contractor" position:
 # **Using Dask to handle large ensemble forecast datasets and perform parallel probabilistic calibration.**

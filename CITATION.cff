@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Reuse only with credit. If you use any part of this work, give the reference below. LICENSE.md has the rules."
+title: "Dask-Accelerated S2S Ensemble Calibration"
+type: software
+abstract: >-
+  A parallel calibration of synthetic subseasonal-to-seasonal ensemble forecasts with Dask: rolling
+  bias correction, spread calibration, rank histograms and the continuous ranked probability score.
+authors:
+  - family-names: "Kopru"
+    given-names: "Esad"
+    website: "https://www.ekopru.com/"
+date-released: 2026-06-16
+url: "https://github.com/efkopru/dask-ensemble-calibration"
+repository-code: "https://github.com/efkopru/dask-ensemble-calibration"
+license-url: "https://github.com/efkopru/dask-ensemble-calibration/blob/master/LICENSE.md"
