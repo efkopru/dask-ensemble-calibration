@@ -4,7 +4,6 @@
 # 
 # By Esad Kopru, 2026. Reuse only with credit: Esad Kopru, Dask-Accelerated S2S Ensemble Calibration, 2026, https://github.com/efkopru/dask-ensemble-calibration
 # 
-# This project demonstrates a key competency for the "AI in S2S Research Contractor" position:
 # **Using Dask to handle large ensemble forecast datasets and perform parallel probabilistic calibration.**
 # 
 # We implement a parallel ensemble calibration pipeline using Dask Arrays. The pipeline corrects systematic bias and adjusts ensemble spread (resolving underdispersion) using a rolling Variance Inflation method, and evaluates reliability using Rank Histograms (Talagrand diagrams) and the Continuous Ranked Probability Score (CRPS).
