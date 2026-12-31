@@ -19,14 +19,14 @@ Do not present the work as your own, and do not suggest that Esad Kopru endorses
 
 Use this wording:
 
-> Esad Kopru, *Dask-Accelerated S2S Ensemble Calibration*, 2026, https://github.com/efkopru/dask-ensemble-calibration
+> Esad Kopru, *S2S Ensemble Calibration with Dask*, 2026, https://github.com/efkopru/dask-ensemble-calibration
 
 Or this BibTeX entry:
 
 ```bibtex
-@misc{kopru2026daskaccelerate,
+@misc{kopru2026s2sensemble,
   author = {Kopru, Esad},
-  title  = {Dask-Accelerated S2S Ensemble Calibration},
+  title  = {S2S Ensemble Calibration with Dask},
   year   = {2026},
   url    = {https://github.com/efkopru/dask-ensemble-calibration}
 }

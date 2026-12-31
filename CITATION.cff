@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: "Reuse only with credit. If you use any part of this work, give the reference below. LICENSE.md has the rules."
-title: "Dask-Accelerated S2S Ensemble Calibration"
+title: "S2S Ensemble Calibration with Dask"
 type: software
 abstract: >-
-  A parallel calibration of synthetic subseasonal-to-seasonal ensemble forecasts with Dask: rolling
-  bias correction, spread calibration, rank histograms and the continuous ranked probability score.
+  A calibration of a simulated ensemble forecast with Dask arrays: rolling bias correction, spread
+  calibration, rank histograms and the continuous ranked probability score.
 authors:
   - family-names: "Kopru"
     given-names: "Esad"
